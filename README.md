@@ -104,6 +104,13 @@ CookingTutorApp/
 
 Built as part of an ASP.NET Core MVC web development course.
 
+## Features Included
+
+- Responsive design with Bootstrap 5
+- Professional cooking images from Unsplash
+- Interactive jQuery-powered calculator
+- Clean, modern UI with custom color scheme
+
 ## License
 
 This project is created for educational purposes.
