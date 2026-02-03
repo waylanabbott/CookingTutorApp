@@ -1,0 +1,61 @@
+@{
+    ViewData["Title"] = "Home - Cooking Mastery";
+}
+
+<div class="hero-section">
+    <h1 class="display-3">Welcome to Cooking Mastery</h1>
+    <p class="lead">Your Personal Guide to Culinary Excellence</p>
+</div>
+
+<div class="content-section">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="~/images/cooking-main.jpg" alt="Chef preparing delicious meal" class="img-fluid rounded shadow mb-4" />
+        </div>
+        <div class="col-md-6">
+            <h2>Discover the Art of Cooking</h2>
+            <p>
+                Cooking is more than just following recipes—it's an art form that combines creativity, technique,
+                and passion. Whether you're a complete beginner or looking to refine your skills, I'm here to guide
+                you through every step of your culinary journey. From mastering basic knife skills to creating
+                restaurant-quality dishes at home, my personalized tutoring approach will help you build confidence
+                in the kitchen.
+            </p>
+            <p>
+                With over 10 years of experience in both professional kitchens and home cooking education, I've
+                developed a teaching method that breaks down complex techniques into manageable steps. My students
+                learn not just what to do, but why they're doing it—understanding the science behind cooking leads
+                to better results and more creativity in your own kitchen adventures.
+            </p>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-md-6 order-md-2">
+            <img src="~/images/cooking-techniques.jpg" alt="Various cooking techniques demonstration" class="img-fluid rounded shadow mb-4" />
+        </div>
+        <div class="col-md-6 order-md-1">
+            <h2>What You'll Learn</h2>
+            <p>
+                My tutoring sessions cover a wide range of culinary skills tailored to your goals and experience
+                level. We'll explore fundamental techniques like sautéing, roasting, and braising, as well as
+                advanced skills such as emulsification, fermentation, and plating. You'll learn how to select the
+                best ingredients, understand flavor profiles, and develop your palate to create balanced, delicious
+                dishes.
+            </p>
+            <p>
+                Beyond technique, I'll teach you kitchen efficiency, meal planning, and how to adapt recipes to your
+                dietary needs and preferences. Whether you want to master Italian cuisine, perfect your baking skills,
+                or learn to cook plant-based meals, I'll create a customized curriculum that fits your interests and
+                schedule. Ready to transform your cooking? Check out my tutoring calculator to see how we can work
+                together!
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="cta-section text-center mt-5 p-5">
+    <h3>Ready to Start Your Culinary Journey?</h3>
+    <p class="lead">Calculate the cost of personalized cooking lessons</p>
+    <a asp-controller="Home" asp-action="Calculator" class="btn btn-primary btn-lg">Get Started</a>
+</div>

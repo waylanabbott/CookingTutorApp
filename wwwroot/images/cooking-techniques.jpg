@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f8f9fa"/>
+
+  <!-- Stovetop -->
+  <rect x="100" y="250" width="600" height="250" rx="15" fill="#424242"/>
+
+  <!-- Burners -->
+  <circle cx="250" cy="350" r="70" fill="#616161"/>
+  <circle cx="250" cy="350" r="60" fill="#757575"/>
+  <circle cx="250" cy="350" r="45" fill="#9e9e9e"/>
+
+  <circle cx="550" cy="350" r="70" fill="#616161"/>
+  <circle cx="550" cy="350" r="60" fill="#757575"/>
+  <circle cx="550" cy="350" r="45" fill="#9e9e9e"/>
+
+  <!-- Flames -->
+  <path d="M 230 360 Q 240 340 250 320 Q 260 340 270 360" fill="#ff6b6b" opacity="0.8"/>
+  <path d="M 235 365 Q 245 350 255 335 Q 265 350 275 365" fill="#ffa726" opacity="0.8"/>
+  <path d="M 240 365 Q 250 355 260 345 Q 270 355 280 365" fill="#ffe66d" opacity="0.9"/>
+
+  <!-- Pan on right burner -->
+  <ellipse cx="550" cy="290" rx="90" ry="15" fill="#37474f"/>
+  <path d="M 460 290 Q 460 260 550 250 Q 640 260 640 290" fill="#546e7a" stroke="#37474f" stroke-width="3"/>
+  <rect x="630" y="275" width="80" height="12" rx="6" fill="#6d4c41"/>
+
+  <!-- Steam -->
+  <path d="M 500 230 Q 490 210 495 190" stroke="#b0bec5" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 550 220 Q 545 200 550 180" stroke="#b0bec5" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 600 230 Q 605 210 600 190" stroke="#b0bec5" stroke-width="4" fill="none" opacity="0.6" stroke-linecap="round"/>
+
+  <!-- Title text -->
+  <text x="400" y="120" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle" fill="#2d3436">
+    Master the Techniques
+  </text>
+  <text x="400" y="560" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#636e72">
+    From basics to advanced skills
+  </text>
+</svg>

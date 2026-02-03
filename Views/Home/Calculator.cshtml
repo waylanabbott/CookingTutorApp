@@ -1,0 +1,88 @@
+@{
+    ViewData["Title"] = "Tutoring Calculator - Cooking Mastery";
+}
+
+<div class="calculator-container">
+    <div class="calculator-header text-center mb-4">
+        <h1 class="display-4">Tutoring Cost Calculator</h1>
+        <p class="lead">Calculate the cost of your personalized cooking lessons</p>
+    </div>
+
+    <div class="calculator-card">
+        <div class="card shadow">
+            <div class="card-body p-5">
+                <form id="calculatorForm">
+                    <div class="mb-4">
+                        <label for="hours" class="form-label fw-bold">Number of Hours</label>
+                        <input type="number"
+                               class="form-control form-control-lg"
+                               id="hours"
+                               placeholder="Enter number of hours"
+                               min="0.5"
+                               step="0.5"
+                               required />
+                        <div id="hoursError" class="text-danger mt-2" style="display: none;">
+                            Please enter a valid positive number
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="hourlyRate" class="form-label fw-bold">Hourly Rate</label>
+                        <div class="input-group input-group-lg">
+                            <span class="input-group-text">$</span>
+                            <input type="text"
+                                   class="form-control"
+                                   id="hourlyRate"
+                                   value="50"
+                                   readonly />
+                            <span class="input-group-text">per hour</span>
+                        </div>
+                        <small class="text-muted">Standard tutoring rate</small>
+                    </div>
+
+                    <div class="d-grid gap-2 mb-4">
+                        <button type="button" id="calculateBtn" class="btn btn-primary btn-lg">
+                            Calculate Total
+                        </button>
+                    </div>
+
+                    <div id="resultSection" style="display: none;">
+                        <hr class="my-4" />
+                        <div class="mb-3">
+                            <label for="total" class="form-label fw-bold">Total Cost</label>
+                            <div class="input-group input-group-lg">
+                                <span class="input-group-text">$</span>
+                                <input type="text"
+                                       class="form-control total-output"
+                                       id="total"
+                                       readonly />
+                            </div>
+                        </div>
+                        <div class="alert alert-success" role="alert">
+                            <strong>Great!</strong> Your total tutoring cost has been calculated.
+                        </div>
+                    </div>
+                </form>
+
+                <div class="mt-4 text-center">
+                    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-left"></i> Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4 text-center text-muted">
+            <p>
+                <small>
+                    <strong>Note:</strong> Sessions are typically scheduled in 1-hour increments.
+                    Half-hour sessions (0.5) are available for quick consultations.
+                </small>
+            </p>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/calculator.js" asp-append-version="true"></script>
+}
